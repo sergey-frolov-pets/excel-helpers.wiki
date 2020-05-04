@@ -1,0 +1,1 @@
+Лицензии Open Source - https://habr.com/ru/post/243091/
