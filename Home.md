@@ -2,7 +2,7 @@
 _Excel tools and VBA snippets for focused business tasks_
 
 * [[Tools|tools]]
-> * [[Multivalue cells macro|tools-multivalue-cells]]
+> * [[Multivalue cells macro|Multivalue cells tool]]
 > * [[Friendly spam sender tool|tools-spam]]
 > * [[Histogram maker tool|tools-histogram]]
 > * [[Decision making tool|tools-decisions]]
