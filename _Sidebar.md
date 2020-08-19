@@ -1,16 +1,16 @@
 ### Using Excel helpers ###
 
 * [[Tools|tools]]
-  * [[Multivalue cells macro|Multivalue cells tool]]
-  * [[Friendly spam sender tool|tools-spam]]
-  * [[Histogram maker tool|tools-histogram]]
-  * [[Decision making tool|tools-decisions]]
-  * [[Dynamic GANTT tool|tools-gantt]]
-  * [[Agenda builder tool|tools-agenda]]
+  * [[Multivalue cells|Multivalue cells tool]]
+  * [[Friendly spam sender|tools-spam]]
+  * [[Histogram maker|tools-histogram]]
+  * [[Decision making|tools-decisions]]
+  * [[Dynamic GANTT|tools-gantt]]
+  * [[Agenda builder|tools-agenda]]
 
 * [[Snippets]]
-  * [[Arrays code|snippets-arrays]]
-  * [[Workbook accessor code|snippets-workbook]]
+  * [[Arrays|snippets-arrays]]
+  * [[Workbook accessor|snippets-workbook]]
 
 * [[TODO|todo]]
 * [[Useful links|useful-links]]
