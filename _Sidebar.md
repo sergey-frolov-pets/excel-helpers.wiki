@@ -13,7 +13,7 @@
     - [[Files and Folders|MFilesAndFolders.bas]]
     - [[Logging|MLogging.bas]]
     - [[Simplify VBA coding|MSugar.bas]]
-    - [[Text|Text.bas]]
+    - [[Text|MText.bas]]
     - [[Windows API|MWindowsAPI.bas]]
 - [[TO DO|todo]]
 - [[Useful links|useful-links]]
