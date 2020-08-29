@@ -11,14 +11,14 @@ Provided under GNU General Public License
 
 ### Contains:  
 * [Sub `Sleep()`](#Sub-Sleep)
-_Make pause in program_
+_Make pause during VBA code execution_
 
 
 ----
 
 
 ### Sub `Sleep()`  
-_Make pause in program_
+_Make pause during VBA code execution_
 
 #### Parameters:  
 `dwMilliseconds` - Duration in milliseconds
