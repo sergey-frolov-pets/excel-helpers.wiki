@@ -51,7 +51,9 @@ _Opens dialog for selecting File or Folder_
 `initialFileName` - Optional. Dialog will open path to this file and select it by default
 
 `extensions` - Optional. Excel extensions by default.
-You can use kewords: "macro" for *.xlsm files, "xlsx" for *.xlsx file, or
+You can use keywords:  
+"macro" for *.xlsm files,  
+"xlsx" for *.xlsx file, or  
 provide your extensions in format "Description1|*.ext1;Description2|*.ext2..."
 
 #### Returns:  
