@@ -7,7 +7,7 @@ version 0.1 (2020-08-20)
 Provided under GNU General Public License  
 
 #### References:   
-no other modules required  
+none  
 
 #### Constants:  
 `DATAOBJECT_BINDING` - Clipboard object ID
