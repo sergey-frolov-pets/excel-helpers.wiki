@@ -111,21 +111,17 @@ Row object
 ----
 
 ### Sub `getArrayFromRow()`  
-_Put values from target row to target dynamic array.
+_Put values from target row to target dynamic array._
 Values can be taken from the first cell of target range to the last cell,
 of the first row in the range, or from the first N columns only.
 
 
 
 For example:
-<code>
+<pre><code>
     getArrayFromRow [C3], myArray, 3
-</code>
-Results:
+</code></pre>
 
-
-
-_
 
 #### Parameters:  
 `firstCell` - Range. Starting cell(s) for taking values
