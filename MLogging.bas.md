@@ -16,23 +16,20 @@ Provided under GNU General Public License
 
 ### Contains:  
 * [Sub `initLogging()`](#Sub-initLogging)
-_Set starting cell for logging. May be extended with additional params._
+_Set starting cell for logging_
 
 * [Sub `log()`](#Sub-log) version: 0.1 (2020-08-28)
-_Copy/paste the Row of selected start cell
-and put there time, reporter, action and comments starting from start Cell_
+_Copy/paste the Row of selected start cell and put there time, reporter, action and comments starting from start Cell_
 
 
 ----
 
 
 ### Sub `initLogging()`  
-_Set starting cell for logging. May be extended with additional params._
+_Set starting cell for logging_
 
 #### Parameters:  
-`Name` - Description
-
-
+`startCell` - cell from the row, which will be used for log() function
 ----
 
 ### Sub `log()`  
