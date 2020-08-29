@@ -10,7 +10,7 @@ Provided under GNU General Public License
 none  
 
 ### Contains:  
-* [Function `Name()`](#Function-Name)
+* [Function `chooseFileOrFolder()`](#Function-Name)
 _Open dialog for selecting File or Folder_
 
 * [Function `getFilesList()`](#Function-getFilesList) version: 0.1 (2020-08-28)
