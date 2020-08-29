@@ -60,7 +60,7 @@ _Wrapper for Application.WorksheetFunction.Match() function_
 _Check if workbook open or not_
 
 * [Sub `deleteAllRowsBelowCell()`](#Sub-deleteAllRowsBelowCell)
-_Check if workbook open or not_
+_Delete ALL non-empy rows below the cell_
 
 * [Sub `findDublicates()`](#Sub-findDublicates)
 _Find rows in selected Range with similar values in selected Columns.
