@@ -28,8 +28,10 @@ _Copy/paste the Row of selected start cell and put there time, reporter, action 
 ### Sub `initLogging()`   
 _Set starting cell for logging_
 
+
 #### Parameters:   
-`startCell` - cell from the row, which will be used for log() function
+`startCell` - cell from the row, which will be used for sub `log()`
+
 ----
 
 ### Sub `log()`  
