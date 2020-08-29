@@ -275,7 +275,7 @@ True if open, or False if not
 _Delete All non-empty row below the target cell_
 
 #### Parameters:  
-`cellBelow` - Target cell address
+`fromRange` - Target cell address
 
 
 ----
