@@ -45,8 +45,7 @@ For example:
 ----
 
 ### Sub `addToArray()`  
-_Add new element to the end of dynamic array
-array starts from index 1_
+_Add new element to the end of dynamic array. Array starts from index 1_
 
 #### Parameters:  
 `arr` - target array
