@@ -48,7 +48,7 @@ _Toggle Excel autoupdate mode - SIGNIFICANTLY speed-ups calculations!_
 
 * [Sub `deleteVisibleRows()`](#Sub-deleteVisibleRows)
 _Delete all non-hidden rows in the ActiveSheet
-Can be used in combination with Filetrs_
+Can be used in combination with Filters_
 
 * [Sub `cloneRow()`](#Sub-cloneRow)
 _Copy source row and paste it before target row_
