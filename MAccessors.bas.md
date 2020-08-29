@@ -272,10 +272,10 @@ True if open, or False if not
 ----
 
 ### Sub `deleteAllRowsBelowCell()`  
-_Delete All non-empty row below the target cell_
+_Delete All non-empty row BELOW the target cell_
 
 #### Parameters:  
-`fromRange` - Target cell address
+`fromRange` - Target cell Range (the row of the first cell in the Range will be used) 
 
 
 ----
