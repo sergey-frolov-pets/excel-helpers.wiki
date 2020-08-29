@@ -272,10 +272,10 @@ True if open, or False if not
 ----
 
 ### Sub `deleteAllRowsBelowCell()`  
-_Check if workbook open or not_
+_Delete All non-empty row below the target cell_
 
 #### Parameters:  
-`wbName` - Workbook name (without path to file)
+`cellBelow` - Target cell address
 
 
 ----
