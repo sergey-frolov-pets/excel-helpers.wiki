@@ -3,7 +3,7 @@
 - [[Tools|tools]]
     - [[Multivalue cells|Multivalue cells tool]]
     - [[Friendly spam sender|Friendly spam sender tool]]
-    - [[Histogram maker|tools-histogram]]
+    - [[Histogram maker|Histogram maker tool]]
     - [[Decision making|tools-decisions]]
     - [[Dynamic GANTT|tools-gantt]]
     - [[Agenda builder|tools-agenda]]
