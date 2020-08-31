@@ -4,7 +4,7 @@ _Excel tools and VBA snippets for focused business tasks_
 * [[Tools|tools]]
   * [[Multivalue cells macro|Multivalue cells tool]]
   * [[Friendly spam sender tool|Friendly spam sender tool]]
-  * [[Histogram maker tool|tools-histogram]]
+  * [[Histogram maker tool|Histogram maker tool]]
   * [[Decision making tool|tools-decisions]]
   * [[Dynamic GANTT tool|tools-gantt]]
   * [[Agenda builder tool|tools-agenda]]
