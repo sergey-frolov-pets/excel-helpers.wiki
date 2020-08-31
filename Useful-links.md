@@ -5,3 +5,4 @@
 |https://habr.com/ru/post/514440/|Защита проекта VBA в MS Excel|
 |https://semver.org/|Semantic Versioning 2.0.0|
 |https://www.conventionalcommits.org/|The Conventional Commits specification|
+|https://github.com/BladeMight/Mahou|Mahou (魔法) - The magic Layout Switcher.|
