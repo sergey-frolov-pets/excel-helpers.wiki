@@ -2,7 +2,7 @@ VBA tool to send **personalized** template-based emails to the list of recipient
 
 ![Friendly spam sender tool](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/spam_sender.png)
 
-1. Copy this file to separate folder and rename it (optional) and open `email` sheet.
+1. Copy this file to separate folder, rename it (optional) and open `email` sheet.
 2. Choose **Importance** of emails from the dropdown box, fill the field `From:` if you have more than one active accounts in your Outlook and fill the `Path to attachments:` field if you plan to attach any files.
 > _Please, keep in mind, that attachments will not be added to the emails if `Path to attachments:` field will not contain **the full path** to the folder with files!_  
 3. Prepare email template (sections `Subject` & `Body`). Use curved brackets `{placeholder_name}` for placeholders you will replace by personal information - I.e. use `{Name}` versus John or Katty - you will add personal information later.
