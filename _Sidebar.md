@@ -2,7 +2,7 @@
 - [[Home]]
 - [[Tools|tools]]
     - [[Multivalue cells|Multivalue cells tool]]
-    - [[Friendly spam sender|tools-spam]]
+    - [[Friendly spam sender|Friendly spam sender tool]]
     - [[Histogram maker|tools-histogram]]
     - [[Decision making|tools-decisions]]
     - [[Dynamic GANTT|tools-gantt]]
