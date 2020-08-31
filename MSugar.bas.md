@@ -11,8 +11,8 @@ none
 
 ### Contains:  
 * [Sub `incr()`](#Sub-incr)
-_Replaces code like i=i+1, or i=i+value
-can be used not only for Numbers_
+_Replaces code like i=i+1, or i=i+value.  
+Can be used not only for Numbers_
 
 * [Sub `addToArray()`](#Sub-addToArray)
 _Add new element to the end of dynamic array. Array starts from index 1_
