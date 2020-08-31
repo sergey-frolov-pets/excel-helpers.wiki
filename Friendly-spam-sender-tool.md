@@ -17,7 +17,7 @@ VBA tool to send **personalized** template-based emails to the list of recipient
 > As a trick for rows you can place empty row BEFORE the recipients you want to skip for this session. I.e. you can put YOUR own email as the first recipient in line 23 and all real recipients starting from line 25 - line 24 should be empty (just insert the row before row 25). In this case you will be the only recipient and can check how your emails will look like.  
 
 5. Check all parts one more time and press `Send emails` button - you are done!  
-> _It's very importaint step, because **you gonna send MANY emails at once!** Use trick from step 4b for testing first._
+> _It's very importaint step, because **you gonna send MANY emails at once!** Use trick from 4b Note for testing first._
 
 6. One of the scenario for this tool is to collect different information from a lot of sources. In this case you can use sheet `reminder` to send reminders on your initial request: 
 ![Reminder](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/spam_sender_reminder.png)
