@@ -16,5 +16,4 @@ _Excel tools and VBA snippets for focused business tasks_
   * [[Simplify VBA coding|MSugar.bas]]
   * [[Text|MText.bas]]
   * [[Windows API|MWindowsAPI.bas]]
-* [[TODO|todo]]
 * [[Useful links|useful-links]]
