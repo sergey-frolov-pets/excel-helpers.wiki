@@ -4,7 +4,7 @@
     - [[Multivalue cells|Multivalue cells tool]]
     - [[Friendly spam sender|Friendly spam sender tool]]
     - [[Histogram maker|Histogram maker tool]]
-    - [[Decision making|tools-decisions]]
+    - [[Decision making|Decision making tool]]
     - [[Dynamic GANTT|tools-gantt]]
     - [[Agenda builder|tools-agenda]]
 - [[Snippets]]
