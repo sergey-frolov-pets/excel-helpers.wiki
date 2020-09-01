@@ -15,5 +15,4 @@
     - [[Simplify VBA coding|MSugar.bas]]
     - [[Text|MText.bas]]
     - [[Windows API|MWindowsAPI.bas]]
-- [[TO DO|todo]]
 - [[Useful links|useful-links]]
