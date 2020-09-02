@@ -3,7 +3,7 @@
 ## Phase 1. Initialization  
 ![step1](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/agenda_builder_init.png)
 
-0. Prepare the file for your event preparation by saving templete with new filename.
+0. Prepare the file for your event preparation by saving templete with new filename.  
 _It can be something like `YYYY-MM-DD_EventName_v01.xlsx`_  
   
 1. Put `Event name` and `Event dates` to cells `B2` and `K3`.  
