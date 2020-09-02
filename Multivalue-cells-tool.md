@@ -1,4 +1,4 @@
-Special form to work with multiple values ​​in one cell (for example, what categories the book belongs to). The values ​​are selected from a list, which significantly speeds up the work.
+**[Special form](https://github.com/sergey-frolov-pets/excel-helpers/tree/master/tools/agenda_builder)** to work with multiple values ​​in one cell (for example, what categories the book belongs to). The values ​​are selected from a list, which significantly speeds up the work.
 
 ![how to use this tool](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/multivalue_about.png)
 
