@@ -6,7 +6,7 @@ _Excel tools and VBA snippets for focused business tasks_
   * [[Friendly spam sender tool|Friendly spam sender tool]]
   * [[Histogram maker tool|Histogram maker tool]]
   * [[Decision making tool|Decision making tool]]
-  * [[Dynamic GANTT tool|tools-gantt]]
+  * [[Dynamic GANTT tool|Dynamic GANTT tool]]
   * [[Agenda builder tool|tools-agenda]]
 * [[Snippets]]
   * [[Access to Excel objects|MAccessors.bas]]
