@@ -1,4 +1,4 @@
-Lightweight tool for creating autoupdated GANTT charts based on cells values.
+**[Lightweight tool](https://github.com/sergey-frolov-pets/excel-helpers/tree/master/tools/dynamic_gantt)** for creating autoupdated GANTT charts based on cells values.
 
 ![Criteria + Experts](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/dynamic_gantt.png) 
   
