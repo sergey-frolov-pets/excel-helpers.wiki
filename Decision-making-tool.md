@@ -1,4 +1,4 @@
-Tool for making decisions based on experts opinions.  
+**[Tool](https://github.com/sergey-frolov-pets/excel-helpers/tree/master/tools/decision_maker)** for making decisions based on experts opinions.  
   
 Solution is based on [Decision support systems](https://en.wikipedia.org/wiki/Decision_support_system) techniques and can easily be extended with multi-points scales, pair-estimation technique for experts or criteria, etc.  
   
