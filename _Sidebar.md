@@ -5,7 +5,7 @@
     - [[Friendly spam sender|Friendly spam sender tool]]
     - [[Histogram maker|Histogram maker tool]]
     - [[Decision making|Decision making tool]]
-    - [[Dynamic GANTT|tools-gantt]]
+    - [[Dynamic GANTT|Dynamic GANTT tool]]
     - [[Agenda builder|tools-agenda]]
 - [[Snippets]]
     - [[Access to Excel objects|MAccessors.bas]]
