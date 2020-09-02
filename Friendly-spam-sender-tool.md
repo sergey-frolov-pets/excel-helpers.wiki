@@ -1,4 +1,4 @@
-VBA tool to send **personalized** template-based emails to the list of recipients via MS Outlook.
+**[VBA tool](https://github.com/sergey-frolov-pets/excel-helpers/tree/master/tools/friendly_spam)** to send **personalized** template-based emails to the list of recipients via MS Outlook.
 
 ![Friendly spam sender tool](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/spam_sender.png)
 
