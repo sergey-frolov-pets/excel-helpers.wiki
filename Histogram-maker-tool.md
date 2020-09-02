@@ -1,4 +1,4 @@
-Tool for playing with data ranges to create nice-looking histogram charts.
+**[Tool](https://github.com/sergey-frolov-pets/excel-helpers/tree/master/tools/histogram_maker)** for playing with data ranges to create nice-looking histogram charts.
 ![Histogram maker tool](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/histogram_maker.png)
 1. Open the sheet `Data` and copy your data points into any of Columns starting from `Row 1`  
 2. Go back to the sheet `Histogram` and enter your `data column name` from the sheet `Data` into cell `D2`
