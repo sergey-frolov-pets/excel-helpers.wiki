@@ -1,0 +1,1 @@
+[`Wiki Home`](https://github.com/sergey-frolov-pets/excel-helpers/wiki)  [`Code`](https://github.com/sergey-frolov-pets/excel-helpers/wiki)  [`Download`](https://github.com/sergey-frolov-pets/excel-helpers/releases/latest/download/excel-helpers.zip)  [`Post new idea/Report bug`](https://github.com/sergey-frolov-pets/excel-helpers/issues/new/choose)
