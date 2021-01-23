@@ -19,6 +19,9 @@
 5. Check all parts one more time and press `Send emails` button - you are done!  
 > _It's very importaint step, because **you gonna send MANY emails at once!** Use trick from 4b Note for testing first._
 
+> It's a **good idea** to send the letters with delay (in this case you will have a chance to check emails in Outbox folder of Outlook). You can set delay interval in minutes (up to 7 days = 60 * 24 * 7 = 10 080 minutes), hours (up to 14 days = 24 * 14 = 336 hours) or days (up to 30 days). _Option added starting version 1.1_
+
+
 6. One of the scenario for this tool is to collect different information from a lot of sources. In this case you can use sheet `reminder` to send reminders on your initial request: 
 ![Reminder](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/spam_sender_reminder.png)
     a. Place all files you got from the answers to the folder stated in `Sub-path to answers:` - it should be subfolder INSIDE the folder with this tool  
