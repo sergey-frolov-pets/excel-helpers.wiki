@@ -16,4 +16,7 @@
     - [[Simplify VBA coding|MSugar.bas]]
     - [[Text|MText.bas]]
     - [[Windows API|MWindowsAPI.bas]]
+- [[Frameworks]]
+    - [[VBA OmniLogger Framework|VBA OmniLogger Framework]]
+    - [[VBA Profiler|VBA Profiler]]
 - [[Useful links|useful-links]]
