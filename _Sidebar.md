@@ -7,6 +7,7 @@
     - [[Decision making|Decision making tool]]
     - [[Dynamic GANTT|Dynamic GANTT tool]]
     - [[Agenda builder|Agenda builder tool]]
+    - [[Update table records tool|Update table records tool]]
     - [[XML Comments to Wiki|VBA XML Comments to Github wiki pages tool]]
 - [[Snippets]]
     - [[Access to Excel objects|MAccessors.bas]]
