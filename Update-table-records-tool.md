@@ -15,4 +15,4 @@ In this case, you can think of each row of these tables as a record, and for con
 Run `UpdateTableRecordsFromOtherWorkbooks()` macro to open special consolidation form, which will help you to do this kind of operations.<br>										
 
 ## How to use `Update table records tool`
-![tables merging workflow]((https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/update-table-workflow.png))<br>
+![tables merging workflow]((https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/update-table-example.png))<br>
