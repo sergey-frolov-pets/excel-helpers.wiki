@@ -8,6 +8,7 @@ _Excel tools and VBA snippets for focused business tasks_
   * [[Decision making tool|Decision making tool]]
   * [[Dynamic GANTT tool|Dynamic GANTT tool]]
   * [[Agenda builder tool|Agenda builder tool]]
+  * [[Update table records tool|Update table records tool]]
   * [[VBA XML Comments to Github wiki pages tool|VBA XML Comments to Github wiki pages tool]]
 * [[Snippets]]
   * [[Access to Excel objects|MAccessors.bas]]
