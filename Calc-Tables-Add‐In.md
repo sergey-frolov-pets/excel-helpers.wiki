@@ -24,7 +24,7 @@
 [![Lesson 4: Save and restore Calc Tables](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/lesson4.png)](https://drive.google.com/file/d/1EqptjUiaa-C9Ss9u9R8Vl9bbbsis1XQr/view?usp=sharing)
 
 ---
-# How to Install an Calc_tables Add-In
+# How to Install Calc Tables Add-In
 
 Here’s a step-by-step guide on how to install an Excel add-in.
 
