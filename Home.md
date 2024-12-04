@@ -2,6 +2,7 @@
 _Excel tools and VBA snippets for focused business tasks_
 
 * [[Tools|tools]]
+  * [[Calc Tables Add-In|Calc Tables Add-In]]
   * [[Multivalue cells macro|Multivalue cells tool]]
   * [[Friendly spam sender tool|Friendly spam sender tool]]
   * [[Histogram maker tool|Histogram maker tool]]
