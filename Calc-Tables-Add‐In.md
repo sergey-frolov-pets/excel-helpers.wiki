@@ -1,4 +1,4 @@
-# [Excel Add-In](https://github.com/sergey-frolov-pets/excel-helpers/tree/master/tools/calc_tables) to work with multi-parameters Excel models.
+[Excel Add-In](https://github.com/sergey-frolov-pets/excel-helpers/tree/master/tools/calc_tables) to work with multi-parameters Excel models.
 
 ## Сalc tables types
 ![about calc tables types](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/Calc_tables_HowTo_types.gif)
@@ -9,7 +9,7 @@
 ## Сalc tables add-in buttons
 ![calc tables buttons](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/Calc_tables_HowTo_buttons.gif)
 
-# Calc_tables Video Lessons
+# Calc Tables Video Lessons
 ## Lesson 1: Select a model to play with
 <video controls>
   <source src="[Lesson 1: Select a model to play with](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/calc_tables_lesson1_choose_model.mp4)" type="video/mp4">
