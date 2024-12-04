@@ -10,30 +10,20 @@
 ![calc tables buttons](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/Calc_tables_HowTo_buttons.png)
 
 # Calc Tables Video Lessons
+
 ## Lesson 1: Select a model to play with
-<video controls>
-  <source src="[Lesson 1: Select a model to play with](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/calc_tables_lesson1_choose_model.mp4)" type="video/mp4">
-  Your browser does not support this video.
-</video>
+[![Lesson 1: Select a model to play with](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/lesson1.png)](https://drive.google.com/file/d/14LpJuUoeQEkT1r4RsUE6jF5jSkalwehl/view?usp=sharing)
 
 ## Lesson 2: Scenarios Calc Table
-<video controls>
-  <source src="[Lesson 2: Scenarios Calc Table](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/Calc_tables_lesson2_scenarios.mp4)" type="video/mp4">
-  Your browser does not support this video.
-</video>
+[![Lesson 2: Scenarios Calc Table](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/lesson2.png)](https://drive.google.com/file/d/1VnfxT-0Q1Bb8_R8QkN10RK5f5ua4-w6s/view?usp=sharing)
 
 ## Lesson 3: Solver Calc Table
-<video controls>
-  <source src="[Lesson 3: Solver Calc Table](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/Calc_tables_lesson3_solver.mp4)" type="video/mp4">
-  Your browser does not support this video.
-</video>
+[![Lesson 3: Solver Calc Table](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/lesson3.png)](https://drive.google.com/file/d/1Hhj8L6gQK5mHcaGue_jy_JtPgeSY_WuX/view?usp=sharing)
 
 ## Lesson 4: Save and restore Calc Tables
-<video controls>
-  <source src="[Lesson 4: Save and restore Calc Tables](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/Сalc_tables_lesson4_save-restore.mp4)" type="video/mp4">
-  Your browser does not support this video.
-</video>
+[![Lesson 4: Save and restore Calc Tables](https://github.com/sergey-frolov-pets/excel-helpers/blob/master/wiki/lesson4.png)](https://drive.google.com/file/d/1EqptjUiaa-C9Ss9u9R8Vl9bbbsis1XQr/view?usp=sharing)
 
+---
 # How to Install an Calc_tables Add-In
 
 Here’s a step-by-step guide on how to install an Excel add-in.
