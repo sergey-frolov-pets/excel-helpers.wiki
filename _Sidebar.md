@@ -1,7 +1,7 @@
 ### Using Excel helpers ###
 - [[Home]]
 - [[Tools|tools]]
-    - [[Calc Tables|Calc Tables Add-In]]
+    - [[Calc Tables|Calc-Tables-Add‐In]]
     - [[Multivalue cells|Multivalue cells tool]]
     - [[Friendly spam sender|Friendly spam sender tool]]
     - [[Histogram maker|Histogram maker tool]]
